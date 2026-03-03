@@ -1,0 +1,6 @@
+source;share/autoalgo/hook/pythonpath.ps1
+source;share/autoalgo/hook/pythonpath.dsv
+source;share/autoalgo/hook/pythonpath.sh
+source;share/autoalgo/hook/ament_prefix_path.ps1
+source;share/autoalgo/hook/ament_prefix_path.dsv
+source;share/autoalgo/hook/ament_prefix_path.sh

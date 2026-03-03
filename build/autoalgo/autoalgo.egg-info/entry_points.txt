@@ -1,0 +1,2 @@
+[console_scripts]
+rgb_node = autoalgo.rgb_node:main

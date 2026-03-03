@@ -1,0 +1,24 @@
+[1.097s] Invoking command in '/home/auto-algo/Autonomous_raspi/src/autoalgo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/auto-algo/Autonomous_raspi/build/autoalgo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/auto-algo/Autonomous_raspi/install/autoalgo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autoalgo build --build-base /home/auto-algo/Autonomous_raspi/build/autoalgo/build install --record /home/auto-algo/Autonomous_raspi/build/autoalgo/install.log --single-version-externally-managed install_data
+[1.427s] running egg_info
+[1.449s] writing ../../build/autoalgo/autoalgo.egg-info/PKG-INFO
+[1.449s] writing dependency_links to ../../build/autoalgo/autoalgo.egg-info/dependency_links.txt
+[1.450s] writing entry points to ../../build/autoalgo/autoalgo.egg-info/entry_points.txt
+[1.451s] writing requirements to ../../build/autoalgo/autoalgo.egg-info/requires.txt
+[1.451s] writing top-level names to ../../build/autoalgo/autoalgo.egg-info/top_level.txt
+[1.499s] reading manifest file '../../build/autoalgo/autoalgo.egg-info/SOURCES.txt'
+[1.500s] writing manifest file '../../build/autoalgo/autoalgo.egg-info/SOURCES.txt'
+[1.500s] running build
+[1.500s] running build_py
+[1.500s] copying autoalgo/rgb_node.py -> /home/auto-algo/Autonomous_raspi/build/autoalgo/build/lib/autoalgo
+[1.501s] running install
+[1.510s] running install_lib
+[1.533s] copying /home/auto-algo/Autonomous_raspi/build/autoalgo/build/lib/autoalgo/rgb_node.py -> /home/auto-algo/Autonomous_raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo
+[1.534s] byte-compiling /home/auto-algo/Autonomous_raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo/rgb_node.py to rgb_node.cpython-312.pyc
+[1.535s] running install_data
+[1.535s] running install_egg_info
+[1.560s] removing '/home/auto-algo/Autonomous_raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo-0.0.0-py3.12.egg-info' (and everything under it)
+[1.560s] Copying ../../build/autoalgo/autoalgo.egg-info to /home/auto-algo/Autonomous_raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo-0.0.0-py3.12.egg-info
+[1.561s] running install_scripts
+[1.726s] Installing rgb_node script to /home/auto-algo/Autonomous_raspi/install/autoalgo/lib/autoalgo
+[1.726s] writing list of installed files to '/home/auto-algo/Autonomous_raspi/build/autoalgo/install.log'
+[1.802s] Invoked command in '/home/auto-algo/Autonomous_raspi/src/autoalgo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/auto-algo/Autonomous_raspi/build/autoalgo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/auto-algo/Autonomous_raspi/install/autoalgo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autoalgo build --build-base /home/auto-algo/Autonomous_raspi/build/autoalgo/build install --record /home/auto-algo/Autonomous_raspi/build/autoalgo/install.log --single-version-externally-managed install_data
