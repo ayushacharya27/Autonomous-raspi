@@ -24,7 +24,9 @@ setup(
     },
     entry_points={
         'console_scripts': [
-	    'rgb_node = autoalgo.rgb_node:main'
+	    'rgb_node = autoalgo.rgb_node:main',
+        'latent_node = autoalgo.latent_classifier_node:main',
+        'serial_node = autoalgo.serial_node:main',
         ],
     },
 )
