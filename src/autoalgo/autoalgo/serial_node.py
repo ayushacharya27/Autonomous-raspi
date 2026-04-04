@@ -14,7 +14,7 @@ class ArduinoSerialNode(Node):
 
         # Open serial connection
         self.serial_port = serial.Serial(
-            '/dev/ttyACM0',   # change if needed
+            '/dev/aruino',   # change if needed
             115200,
             timeout=1
         )
@@ -34,8 +34,8 @@ class ArduinoSerialNode(Node):
     def joy_callback(self, msg):
 
         # Example axis mapping
-        x_axis = int(msg.axes[4] * 60)
-        y_axis = int(msg.axes[0] * 60)
+        x_axis = int(msg.axes[4] * 100)
+        y_axis = int(msg.axes[0] * 100)
 
         command = f"{x_axis},{y_axis}\n"
 

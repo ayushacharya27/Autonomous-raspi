@@ -9,7 +9,12 @@ setup.py
 ../../build/autoalgo/autoalgo.egg-info/top_level.txt
 ../../build/autoalgo/autoalgo.egg-info/zip-safe
 autoalgo/__init__.py
+autoalgo/arduino_control_node.py
+autoalgo/latent_classifier_node.py
+autoalgo/llm_node.py
 autoalgo/rgb_node.py
+autoalgo/serial_node.py
+autoalgo/yolo_node.py
 resource/autoalgo
 test/test_copyright.py
 test/test_flake8.py

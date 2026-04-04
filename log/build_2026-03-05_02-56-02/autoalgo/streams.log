@@ -1,0 +1,32 @@
+[0.584s] Invoking command in '/home/ayush/Autonomous-raspi/src/autoalgo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ayush/Autonomous-raspi/build/autoalgo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autoalgo build --build-base /home/ayush/Autonomous-raspi/build/autoalgo/build install --record /home/ayush/Autonomous-raspi/build/autoalgo/install.log --single-version-externally-managed install_data
+[0.737s] running egg_info
+[0.747s] writing ../../build/autoalgo/autoalgo.egg-info/PKG-INFO
+[0.748s] writing dependency_links to ../../build/autoalgo/autoalgo.egg-info/dependency_links.txt
+[0.748s] writing entry points to ../../build/autoalgo/autoalgo.egg-info/entry_points.txt
+[0.748s] writing requirements to ../../build/autoalgo/autoalgo.egg-info/requires.txt
+[0.748s] writing top-level names to ../../build/autoalgo/autoalgo.egg-info/top_level.txt
+[0.768s] reading manifest file '../../build/autoalgo/autoalgo.egg-info/SOURCES.txt'
+[0.770s] writing manifest file '../../build/autoalgo/autoalgo.egg-info/SOURCES.txt'
+[0.770s] running build
+[0.770s] running build_py
+[0.770s] copying autoalgo/latent_classifier_node.py -> /home/ayush/Autonomous-raspi/build/autoalgo/build/lib/autoalgo
+[0.771s] copying autoalgo/arduino_control_node.py -> /home/ayush/Autonomous-raspi/build/autoalgo/build/lib/autoalgo
+[0.771s] copying autoalgo/llm_node.py -> /home/ayush/Autonomous-raspi/build/autoalgo/build/lib/autoalgo
+[0.771s] running install
+[0.775s] running install_lib
+[0.786s] copying /home/ayush/Autonomous-raspi/build/autoalgo/build/lib/autoalgo/latent_classifier_node.py -> /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo
+[0.786s] copying /home/ayush/Autonomous-raspi/build/autoalgo/build/lib/autoalgo/arduino_control_node.py -> /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo
+[0.786s] copying /home/ayush/Autonomous-raspi/build/autoalgo/build/lib/autoalgo/llm_node.py -> /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo
+[0.786s] byte-compiling /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo/latent_classifier_node.py to latent_classifier_node.cpython-312.pyc
+[0.787s] byte-compiling /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo/arduino_control_node.py to arduino_control_node.cpython-312.pyc
+[0.788s] byte-compiling /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo/llm_node.py to llm_node.cpython-312.pyc
+[0.788s] running install_data
+[0.788s] running install_egg_info
+[0.799s] removing '/home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo-0.0.0-py3.12.egg-info' (and everything under it)
+[0.799s] Copying ../../build/autoalgo/autoalgo.egg-info to /home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages/autoalgo-0.0.0-py3.12.egg-info
+[0.800s] running install_scripts
+[0.872s] Installing latent_node script to /home/ayush/Autonomous-raspi/install/autoalgo/lib/autoalgo
+[0.872s] Installing rgb_node script to /home/ayush/Autonomous-raspi/install/autoalgo/lib/autoalgo
+[0.872s] Installing serial_node script to /home/ayush/Autonomous-raspi/install/autoalgo/lib/autoalgo
+[0.872s] writing list of installed files to '/home/ayush/Autonomous-raspi/build/autoalgo/install.log'
+[0.889s] Invoked command in '/home/ayush/Autonomous-raspi/src/autoalgo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ayush/Autonomous-raspi/build/autoalgo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayush/Autonomous-raspi/install/autoalgo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autoalgo build --build-base /home/ayush/Autonomous-raspi/build/autoalgo/build install --record /home/ayush/Autonomous-raspi/build/autoalgo/install.log --single-version-externally-managed install_data
